@@ -1,0 +1,40 @@
+# Build
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Rider
+.idea/
+
+# VSCode
+.vscode/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# .NET Core
+*.runtimeconfig.json
+*.deps.json
+
+# Test
+TestResults/
+*.trx
+
+# Coverage
+coverage/
+*.coverage
+
+# Secrets
+appsettings.Development.json
+appsettings.Local.json
+
+# NuGet
+*.nupkg
